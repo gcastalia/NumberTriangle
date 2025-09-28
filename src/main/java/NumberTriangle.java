@@ -132,21 +132,21 @@ public class NumberTriangle {
 
         String line = br.readLine();
         while (line != null) {
-//
-//            String[] numbers = line.split(" ");
-//            NumberTriangle[] currentRow = new NumberTriangle[numbers.length];
-//            for (int i = 0; i < numbers.length; i++) {
-//                    currentRow[i] = new NumberTriangle(Integer.parseInt(numbers[i]));
-//            }
-//            if (top == null) {top = currentRow[0];}
-//            if (previousRow != null) {
-//                for (int i = 0; i + 1 < numbers.length; i++) {
-//                    previousRow[i].setLeft(currentRow[i]);
-//                    previousRow[i].setRight(currentRow[i + 1]);
-//                }
-//            }
-//
-//             previousRow = currentRow ;
+
+            String[] numbers = line.split(" ");
+            NumberTriangle[] currentRow = new NumberTriangle[numbers.length];
+            for (int i = 0; i < numbers.length; i++) {
+                    currentRow[i] = new NumberTriangle(Integer.parseInt(numbers[i]));
+            }
+            if (top == null) {top = currentRow[0];}
+            if (previousRow != null) {
+                for (int i = 0; i + 1 < numbers.length; i++) {
+                    previousRow[i].setLeft(currentRow[i]);
+                    previousRow[i].setRight(currentRow[i + 1]);
+                }
+            }
+
+             previousRow = currentRow ;
 
 
 
